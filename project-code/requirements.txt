@@ -1,0 +1,40 @@
+# Python 3.12. Versions are those of the environment used to develop and run the code.
+# torch: install the build matching your CUDA version from https://pytorch.org
+# (developed with torch 2.9.0+cu130).
+torch==2.9.0
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.2
+scikit-learn==1.6.1
+threadpoolctl==3.6.0
+xgboost==2.1.4
+tsai==0.4.0
+fastai==2.8.2
+torchmetrics==1.6.1
+torcheval==0.0.7
+tqdm==4.67.1
+tabulate==0.9.0
+wfdb==4.2.0
+matplotlib==3.10.3
+
+# Explanation methods. lime/shap/DiCE/anchor/TSInterpret/lore_sa are vendored in
+# _external_libs/ (modified copies); the packages below are their dependencies.
+lime==0.2.0.1
+scikit-image==0.26.0
+slicer==0.0.8
+numba==0.61.2
+cloudpickle==3.1.1
+raiutils==0.4.2
+jsonschema==4.24.0
+deap==1.4.3
+# Imported by the TSInterpret package __init__ (only TSEvo and CoMTE are used).
+captum==0.7.0
+pyts==0.13.0
+pymop==0.2.4
+scikit-optimize==0.10.2
+tensorflow==2.19.0
+keras==3.10.0
+tf-explain==0.3.1
+torchcam==0.4.0
+tslearn==0.6.3
+seaborn==0.13.2
